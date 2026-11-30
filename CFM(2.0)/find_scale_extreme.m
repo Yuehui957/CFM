@@ -86,9 +86,9 @@ function[key_point_array]=find_scale_extreme(MSC_R_function, threshold, sigma, r
     [~, i, ~] = unique(uni1, 'rows', 'first');
     key_point_array = key_point_array(sort(i)',:);
 
-    if size(key_point_array, 1) > 15000
+    if size(key_point_array, 1) > 8000
         [~, idx] = sort(key_point_array(:,6), 'descend');
-        key_point_array = key_point_array(idx(1:15000), :);
+        key_point_array = key_point_array(idx(1:8000), :);
     end
     
 end
