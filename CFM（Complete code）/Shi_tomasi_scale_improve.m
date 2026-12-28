@@ -99,8 +99,7 @@ function [MSC_R_function, gradient, angle] = Shi_tomasi_scale_improve(CFMscale_s
 
     end
     
-    fprintf('曲率权重最大值: %.4f\n', global_max_K);
-    fprintf('最终响应最大值: %.2f\n', max(MSC_R_function(:)));
+
 
     
 end
